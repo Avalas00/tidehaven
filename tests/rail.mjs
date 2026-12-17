@@ -1,0 +1,18 @@
+import assert from 'node:assert/strict';
+import {POI,room,slope,seaEdge} from '../dist/km-layout.js';
+import {railService,station,bay,coastWalkX,serviceCycle,platformLevel} from '../dist/km-rail-route.js';
+for(const n of ['station','coast'])assert.ok(room(POI[n].x,POI[n].z,0));
+for(let x=-19;x<3.8;x+=.25)assert.ok(room(x,station.z,0),'station entrance '+x);
+for(let z=-67;z<70;z+=.5)assert.ok(room(coastWalkX,z,0),'coastal path '+z);
+for(let x=-2.5;x<coastWalkX;x+=.35)assert.ok(room(x,63.5,20,.30,true),'pedestrian station-to-coast route '+x);
+assert.equal(railService(2).stop,'station');assert.ok(railService(2).door>.99);
+assert.equal(railService(35).stop,'bay');assert.ok(railService(35).door>.99);
+assert.equal(railService(20).door,0);assert.equal(railService(20).stop,null);
+assert.equal(railService(2).z,station.terminalZ);assert.equal(railService(35).z,bay.z);
+assert.ok(railService(22).z>railService(24).z);assert.ok(railService(47).z<railService(50).z);
+assert.ok(railService(20).closed);assert.equal(room(6,0,20,.3,railService(20).closed),false);
+assert.deepEqual(railService(3),railService(serviceCycle+3));
+assert.equal(platformLevel(3.54,station.terminalZ),station.platformY);
+assert.equal(platformLevel(2.49,bay.z),bay.platformY);
+assert.ok(slope(seaEdge(0)-.4,0)<slope(27,0));
+console.log('Station entrance, platform, coast path, train dwells/doors, moving camera route and track interlock passed.');
