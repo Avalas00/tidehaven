@@ -1,0 +1,12 @@
+Enoshima Station visual reference, Enoshima Electric Railway official station information and exterior photo:
+https://enoden.co.jp/train/station/enoshima/
+https://enoden.co.jp/common/images/train/station-enoshima-main-01.jpg
+https://enoden.co.jp/common/images/train/pdf/06-station-floor-enoshima-20260402.pdf
+Enoden 300-series shape and published dimensions reference:
+https://enoden.co.jp/fan/museum/vehicle/300/
+The scene contains original meshes. Source photos and the operator's diagram are not packaged with the game.
+Station details are modeled from public photos and a schematic, not a measured architectural survey.
+The route, beach access and second stop are composed for this fictional walking district, not a 1:1 map of Fujisawa.
+Route and coastal character reference (not a source of packaged imagery):
+https://www.gov-online.go.jp/eng/publicity/book/hlj/html/201906/201906_13_en.html
+The V6 upholstery and undercarriage detail is an original Blender model.
