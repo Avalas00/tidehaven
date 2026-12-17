@@ -1,0 +1,23 @@
+Tidehaven / Shonan coast — original interactive game, not a measured reconstruction.
+
+Rendering studies adapted from petergpt/cpp-3d-styles (MIT; see LICENSE-MIT.txt)
+Revision 839fc738a85513fc7bd14fb36076029e3d6ac89f
+Base https://github.com/petergpt/cpp-3d-styles/tree/839fc738a85513fc7bd14fb36076029e3d6ac89f/skills/code-to-video-cpp/library/source/
+#503 · 126c/src/126/main.cpp: locally reworked aggregate, wetness and roughness;
+    dynamic lower camera with blur over standing water, no pre-recorded footage.
+#545 · 137a/src/137/main.cpp: superellipsoid pebbles, decaying foam bands,
+    shallow-bed transmission and wet/dry sand.
+#569 · 143a/src/143/watch.hpp and main.cpp: cutter hull, cambered sails,
+    wake and bow/stern sampling of the scene's wave displacement.
+Original camera path, gameplay, water fields, seaside town, lighting and shore.
+No source films, soundtracks, third-party footage or game assets were copied.
+
+CC0 upper-hemisphere HDR lighting inputs, converted to local maps:
+https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky
+Greg Zaal, sky edits by Jarod Guest
+https://polyhaven.com/a/industrial_sunset_02_puresky
+Sergej Majboroda, sky edits by Jarod Guest
+https://polyhaven.com/license
+
+16 multi-angle vehicle renders baked from existing Mint CC0 meshes in km-assets.
+See ../km-assets/CREDITS.txt and ../materials/CREDITS.txt for original sources.
